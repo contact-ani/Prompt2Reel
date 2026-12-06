@@ -230,11 +230,10 @@ The application follows this workflow:
 
 ---
 
-<<<<<<< HEAD
+
 **Project Name:** Prompt2Reel  
 =======
 **Project Name:** Prompt2Reel 
->>>>>>> 6ed3563e26b8eac0c7d209e097efea7489ae3fe4
 **Project Type:** AI-Powered Web Application  
 **Architecture:** React Frontend + Node.js/Express Backend  
 **Video Format:** MP4 (1080 × 1920)  
