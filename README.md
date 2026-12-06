@@ -1,4 +1,4 @@
-# Prompt2Reel
+# MiniPrompt2Video
 
 **An AI-powered text-to-video generation platform**
 
