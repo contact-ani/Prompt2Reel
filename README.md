@@ -183,7 +183,7 @@ The current version has some limitations:
 
 10. **Basic Error Handling:** The application provides basic error messages, but advanced retry mechanisms and recovery systems are not implemented.
 
-11. **Gemini API Usage Limit:** In the application I currently use a free-tier Gemini API key with a limited daily request quota (approximately 2–3 requests per day). As a result, repeated script or voice generation attempts have failed once the daily quota is exhausted.
+11. **Gemini API Usage Limit:** In the application I've currently used i.e. a free Gemini API key with a limited daily request quota (2 requests per day). As a result, repeated script or voice generation attempts have failed once the daily quota is exhausted.
 
 ---
 
