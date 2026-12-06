@@ -60,7 +60,7 @@ function App() {
       setScenes(result.scenes || []);
     } catch (requestError) {
       setError(
-        requestError.message || "Could not reach the MiniPrompt2Video backend"
+        requestError.message || "Could not reach the Prompt2Reel backend"
       );
     } finally {
       setIsGeneratingScript(false);
@@ -112,7 +112,7 @@ function App() {
       </main>
 
       <footer className="app-footer">
-        <span>© 2026 MiniPrompt2Video</span>
+        <span>© 2026 Prompt2Reel</span>
         <span>Crafted for creative minds.</span>
       </footer>
     </div>

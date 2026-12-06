@@ -8,7 +8,7 @@ function Navbar() {
         <div className="brand-icon">
           <Clapperboard size={23} />
         </div>
-        <span>MiniPrompt<span className="brand-highlight">2Video</span></span>
+        <span>Prompt2<span className="brand-highlight">Reel</span></span>
       </div>
 
       <div className="nav-right">
