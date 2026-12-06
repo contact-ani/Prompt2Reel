@@ -230,7 +230,7 @@ The application follows this workflow:
 
 ---
 
-**Project Name:** Prompt2Reel  
+**Project Name:** MiniPrompt2Video  
 **Project Type:** AI-Powered Web Application  
 **Architecture:** React Frontend + Node.js/Express Backend  
 **Video Format:** MP4 (1080 × 1920)  
