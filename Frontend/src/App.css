@@ -1,5 +1,5 @@
 /* =================================
-   PROMPT2REEL - PREMIUM DARK UI
+   MINIPROMPT2VIDEO - PREMIUM DARK UI
 ================================= */
 
 .app-container {
@@ -923,7 +923,7 @@ textarea::placeholder {
 }
 /* Live Clock */
 
-/* Prompt2Reel - Minimal Clock */
+/* MiniPrompt2Video - Minimal Clock */
 .nav-right .minimal-clock {
   display: flex !important;
   align-items: center !important;

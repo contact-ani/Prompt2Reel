@@ -48,7 +48,7 @@ function Workspace({
             <a
               className="download-link"
               href={`data:text/plain;charset=utf-8,${encodeURIComponent(srt)}`}
-              download="prompt2reel-captions.srt"
+              download="miniprompt2video-captions.srt"
             >
               <Captions size={16} />
               Download captions

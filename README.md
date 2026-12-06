@@ -1,8 +1,8 @@
-# Prompt2Reel
+# MiniPrompt2Video
 
 **An AI-powered text-to-video generation platform**
 
-Prompt2Reel is a web application that transforms text prompts into short vertical videos. It uses AI to generate video scripts, finds relevant images, creates voiceovers, and combines everything into an MP4 video with captions.
+MiniPrompt2Video is a web application that transforms text prompts into short vertical videos. It uses AI to generate video scripts, finds relevant images, creates voiceovers, and combines everything into an MP4 video with captions.
 
 ---
 
@@ -23,7 +23,7 @@ Make sure the following are installed:
 
 ```bash
 git clone <repository-url>
-cd Prompt2Reel
+cd MiniPrompt2Video
 ```
 
 ### Step 2: Configure Backend
@@ -189,7 +189,7 @@ The current version has some limitations:
 
 ### Google Gemini AI
 
-Gemini is the primary AI technology used in Prompt2Reel.
+Gemini is the primary AI technology used in MiniPrompt2Video.
 
 **Gemini 3.5 Flash Lite**
 - Generates scripts from user-provided topics.
@@ -228,7 +228,7 @@ The application follows this workflow:
 
 ---
 
-**Project Name:** Prompt2Reel  
+**Project Name:** MiniPrompt2Video  
 **Project Type:** AI-Powered Web Application  
 **Architecture:** React Frontend + Node.js/Express Backend  
 **Video Format:** MP4 (1080 × 1920)  

@@ -1,6 +1,6 @@
-# Prompt2Reel
+# MiniPrompt2Video
 
-Prompt2Reel generates short video scripts with Gemini and renders vertical videos
+MiniPrompt2Video generates short video scripts with Gemini and renders vertical videos
 with Unsplash imagery, Gemini voiceover, and an SRT caption track.
 
 ## Requirements
